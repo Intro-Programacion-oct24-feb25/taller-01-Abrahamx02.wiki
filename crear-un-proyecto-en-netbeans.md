@@ -20,6 +20,9 @@ los pasos para crear un proyecto en **netbeans** es el siguiente
 ![image](https://github.com/user-attachments/assets/225c996a-e6c6-4b84-a234-f349d0daf46b)
 
 ## 6. 
+![image](https://github.com/user-attachments/assets/99adc0d2-0125-468e-ad75-d3eeac192fab)
+
+
 
 
 

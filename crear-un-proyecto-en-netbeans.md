@@ -19,7 +19,7 @@ los pasos para crear un proyecto en **netbeans** es el siguiente
 ## 5. al lado de categories tenemos **proyects:** donde seleccionaremos la opción de ([☕](https://emojipedia.org/es/bebida-caliente)java application) y le damos next..
 ![image](https://github.com/user-attachments/assets/225c996a-e6c6-4b84-a234-f349d0daf46b)
 
-## 6. le colocamos el nombre a nuestra elección en (**proyect name**) en mi caso esta "NUEVO PROYECTO UTPL"
+## 6. le colocamos el nombre a nuestra elección en (**proyect name**) en mi caso esta "NUEVO.PROYECTO.UTPL"
 ![image](https://github.com/user-attachments/assets/99adc0d2-0125-468e-ad75-d3eeac192fab)
 
 ## 7.

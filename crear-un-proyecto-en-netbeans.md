@@ -2,10 +2,22 @@
 
 los pasos para crear un proyecto en **netbeans** es el siguiente
 
-## 1. uno
+## 1. ejecutamos la aplicación : **apache netbeans21** 💯 
+![image](https://github.com/user-attachments/assets/a213751a-75e2-44d6-a009-fe1902594231)
 
-## 2. dos
 
-## 3. tres
+## 2. se nos abrirá el menu principal y todas sus funciones, en la parte superior tenemos la barra de herramientas 
+![image](https://github.com/user-attachments/assets/c60fd407-3589-4c6e-9a2f-40770d6cf16f)
+
+
+## 3. en la barra de herramientas accedemos a (**file**) en la primera opción ([📂](https://emojiterra.com/es/carpeta-archivos-abierta/)new proyect..) 
+![image](https://github.com/user-attachments/assets/916597e2-f1bd-44d3-9b3d-f533ae1d3793)
+
+## 4. se nos desplegara una pestaña con opciones para la creación de tu proyecto, en el apartado de categories seleccionamos la opción de ([📂](https://emojiterra.com/es/carpeta-archivos-abierta/)java with ant)
+![image](https://github.com/user-attachments/assets/ac5c3bff-135a-4bf9-b3b7-d5ab73e19f55)
+
+## 5.
+![image](https://github.com/user-attachments/assets/225c996a-e6c6-4b84-a234-f349d0daf46b)
+
 
 

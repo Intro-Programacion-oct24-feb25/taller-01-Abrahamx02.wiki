@@ -22,7 +22,10 @@ los pasos para crear un proyecto en **netbeans** es el siguiente
 ## 6. le colocamos el nombre a nuestra elección en (**proyect name**) en mi caso esta "NUEVO.PROYECTO.UTPL"
 ![image](https://github.com/user-attachments/assets/99adc0d2-0125-468e-ad75-d3eeac192fab)
 
-## 7.
+## 7.se nos abrira el proyecto con todos sus estructuras de carpetas en nuestro ID ![image](https://github.com/user-attachments/assets/4adf7df9-c699-4629-afa1-7a75482e06ee)
+
+![image](https://github.com/user-attachments/assets/26f570de-ed8f-4537-b494-a611ebe91115)
+
 
 
 

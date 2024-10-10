@@ -16,8 +16,10 @@ los pasos para crear un proyecto en **netbeans** es el siguiente
 ## 4. se nos desplegara una pestaña con opciones para la creación de tu proyecto, en el apartado de categories seleccionamos la opción de ([📂](https://emojiterra.com/es/carpeta-archivos-abierta/)java with ant)
 ![image](https://github.com/user-attachments/assets/ac5c3bff-135a-4bf9-b3b7-d5ab73e19f55)
 
-## 5.
+## 5. al lado de categories tenemos **proyects:** donde seleccionaremos la opción de ([☕](https://emojipedia.org/es/bebida-caliente)java application) y le damos next..
 ![image](https://github.com/user-attachments/assets/225c996a-e6c6-4b84-a234-f349d0daf46b)
+
+## 6. 
 
 
 
